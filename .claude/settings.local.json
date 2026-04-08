@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__doc__read_project_oas_c0qj9c",
+      "mcp__doc__read_project_oas_ref_resources_c0qj9c",
+      "Bash(npx vite:*)",
+      "mcp__doc__refresh_project_oas_c0qj9c",
+      "mcp__doc__read_project_oas_audi9l",
+      "mcp__doc__read_project_oas_ref_resources_audi9l",
+      "mcp__doc__read_project_oas_ref_resources_dcorhi",
+      "WebFetch(domain:gitcode.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:api.github.com)"
+    ]
+  }
+}
